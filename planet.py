@@ -79,8 +79,7 @@ class planet():
   def find_density(self) -> float:
     """ 
     """
-    density = self.mass / self.radius
-    self.density = density
+    density = self.mass / ((4/3) * math.pi * self.radius**3)    self.density = density
     return density
 
   def find_velocity(self) -> float:
